@@ -1,0 +1,44 @@
+.description {
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 1.4rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+}
+
+.cancel,
+.confirm,
+.confirmDanger {
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 0.65rem 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.cancel {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.confirm {
+  background: var(--blueberry-accent);
+  color: #fff;
+}
+
+.confirmDanger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.cancel:hover,
+.confirm:hover,
+.confirmDanger:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
